@@ -958,7 +958,7 @@ namespace v0449_shared
   {
     public C2Plc()
     {
-      cmdReq = new UInt16[1];
+      cmdReq = new UInt16[2];
       auxPar = new Int16[10];
     }
 

@@ -193,6 +193,12 @@ namespace v0449_shared
     public List<cdSerieDati> cdSDsTp = new List<cdSerieDati>();
     public List<cdYAxis> cdYAsTp = new List<cdYAxis>();
 
+    public bool pulsaBanco;
+    public bool pulsaSiringa;
+    public bool pulsaTrapezio;
+    public bool pulsaSinusoide;
+
+
     public DATA_WORK()
     {
       spTFluido = new setPoint();
