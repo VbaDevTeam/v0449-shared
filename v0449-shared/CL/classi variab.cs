@@ -81,7 +81,7 @@ namespace v0449_shared
     public BitInt[] flSt;
     public BitInt[] diCmd;
     public BitInt[] doCmd;
-    static int cmdNo = 1;
+    static int cmdNo = 2;
     public BitInt[] cmdBancoStatusAut = new BitInt[cmdNo];
     public BitInt[] cmdBancoStatusMan = new BitInt[cmdNo];
 
