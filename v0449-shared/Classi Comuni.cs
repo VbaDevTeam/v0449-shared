@@ -1038,9 +1038,12 @@ namespace v0449_shared
     }
 
     //public Int16[] AI { get; set; }// buffer per TUTTI i canali, comuni e di circuito (qui ripreso come segnaposto);
-    public UInt16 cmdStAut { get; set; }//;
-    public UInt16 cmdStMan { get; set; }//;
-    public UInt16 cmdSt { get; set; }//;
+    public UInt16 cmdStAut0 { get; set; }//;
+    public UInt16 cmdStAut1 { get; set; }//;
+    public UInt16 cmdStMan0 { get; set; }//;
+    public UInt16 cmdStMan1 { get; set; }//;
+    public UInt16 cmdSt0 { get; set; }//;
+    public UInt16 cmdSt1 { get; set; }//;
     public Int16 flVari0 { get; set; }//;
     public Int16 flVari1 { get; set; }//;
     public Int16 comStatus { get; set; }//;
