@@ -349,6 +349,7 @@ namespace v0449_shared
     public bool abilSpPressLow { get; set; }
     public bool abilSpPressHigh { get; set; }
     public bool abilSpTempIRed { get; set; }
+    //public bool abilPulsSiri { get; set; }
 
     public setPoint spPort { get; set; }
     public setPoint spTsRUp { get; set; }
@@ -374,6 +375,7 @@ namespace v0449_shared
 
     //Pulsazione
     public ParametroVba abilPuls { get; set; }
+    public ParametroVba abilSiri { get; set; }
     public ParametroVba numePuls { get; set; }
     public ParametroVba abilSinu { get; set; }
     public ParametroVba frPulsaS { get; set; }
@@ -432,6 +434,7 @@ namespace v0449_shared
 
       //Pulsazione
       abilPuls = new ParametroVba(1, 1, "Abilitazione pulsazione", typeof(Boolean).ToString());
+      abilSiri = new ParametroVba(1, 1, "Abilitazione siringa", typeof(Boolean).ToString());
       numePuls = new ParametroVba(1, 60.0, "N° cicli pulsazione", typeof(Double).ToString());
       abilSinu = new ParametroVba(2, 1, "Abilitazione sinusoide", typeof(Boolean).ToString());
       frPulsaS = new ParametroVba(3, 2, "Frequenza pulsazione [Hz]", typeof(Int32).ToString());
@@ -481,6 +484,7 @@ namespace v0449_shared
         setPortata = this.setPortata,
 
         abilPuls = this.abilPuls,
+        abilSiri = this.abilSiri,
         numePuls = this.numePuls,
         abilSinu = this.abilSinu,
         frPulsaS = this.frPulsaS,
@@ -516,6 +520,7 @@ namespace v0449_shared
     {
       tmp2.Clear();
       tmp2.Add(abilPuls);
+      tmp2.Add(abilSiri);
       tmp2.Add(numePuls);
       tmp2.Add(abilSinu);
       tmp2.Add(frPulsaS);
