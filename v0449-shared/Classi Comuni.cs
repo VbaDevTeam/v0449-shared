@@ -255,7 +255,7 @@ namespace v0449_shared
     {
 
       rHeader = lrHeader;
-      string reader;
+      string reader = "";
       try
       {
         reader = lCMini.Confapps.Find(rHeader.RhCdCaSetNo).CaConfigData;
@@ -263,7 +263,7 @@ namespace v0449_shared
       catch (Exception ex)
       {
         V.evtLog.Error("ClassiComuni.cs, 231 - {@ex}", ex);
-        reader = lCMini.Confapps.ToList().Where(a => a.CaType == "TestConf").Max().ToString();
+        reader =  lCMini.Confapps.ToList().Where(a => a.CaType == "TestConf").Max().ToString();
       }
       var serializer = new XmlSerializer(typeof(DATA_CONF_TEST));
       using (TextReader ddsreader = new StringReader(reader))
